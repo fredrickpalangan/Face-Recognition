@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<!-- Dummy placeholder. Di lingkungan nyata, Anda sebaiknya mengganti file ini
+     dengan file haarcascade_frontalface_default.xml asli dari OpenCV:
+     biasanya berada di: <python_env>/Lib/site-packages/cv2/data/haarcascade_frontalface_default.xml
+-->
+
